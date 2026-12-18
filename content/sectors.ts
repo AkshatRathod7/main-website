@@ -38,9 +38,9 @@ export const SECTORS: Sector[] = [
   {
     key: "creators",
     name: "Creators & experts",
-    line: "Experts turned into businesses, not just bigger pages.",
+    line: "We don't just post for creators. We're the growth partner behind the page: the clarity, the system and the business.",
     clients: ["CA Priyanshi Yadav", "Karishma Rathod", "Meher On Money", "Will Power Star"],
-    proof: { v: "12–15", k: "reels a month, fully done for a Chartered Accountant", who: "CA Priyanshi Yadav" },
+    proof: { v: "5K → 23K", k: "followers for a CA who started out unsure what to post, with a complete system behind her", who: "CA Priyanshi Yadav" },
   },
   {
     key: "finance",

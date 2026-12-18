@@ -10,6 +10,7 @@
  * Honesty rules: nothing invented. Figures on the earlier site that the deck doesn't carry (169K views, 10K in
  * two weeks, 2K → 7K, 0 → 15K, named sponsors and partners, a founder's age) are left out until there is a
  * screenshot, link or record behind them. Where there is no verified result, `impact` says what is in progress.
+ * Priyanshi Yadav 5K → 23K followers: confirmed by the founder, 18 Dec 2026.
  * `quote.approved` stays false until the client signs off; unapproved quotes don't render in production.
  */
 
@@ -216,25 +217,26 @@ export const CASES: Case[] = [
   {
     slug: "priyanshi-yadav",
     client: "Priyanshi Yadav",
-    line: "We turned 8 years of CA expertise into a creator business.",
-    before: "Deep financial expertise with no system to turn it into a brand.",
+    line: "We took a confused creator from 5K to 23K followers, and built the whole system behind her.",
+    before: "A Chartered Accountant at 5K followers, unsure what to post, who it was for, or how any of it would become a business.",
     track: "Grow",
     sector: "Professional services",
-    focus: "Personal brand",
-    challenge: "A Chartered Accountant with 8 years' experience and real expertise, but no system to turn it into a brand.",
-    mandate: "Run her whole content studio, and build the first ways for her expertise to earn online.",
+    focus: "Growth partnership",
+    challenge: "Priyanshi came to us as a Chartered Accountant with 8 years' experience and about 5K followers. The expertise was real. The direction wasn't: no clear niche, no format she owned, no rhythm, and no idea how the page would ever earn. She didn't need someone to post for her. She needed a partner to work out what she should be known for, and to build everything around it.",
+    mandate: "Be her growth partner, not her posting service: find her position, build the system that runs it, and turn the attention into a business.",
     built: [
-      "The signature series. Created \"Priyanshi Ranks It\" and \"If I Were Your CA\".",
-      "The full-stack studio. We run everything: scripts, editing, covers, captions and posting.",
-      "The YouTube launch. Built her long-form channel, \"Smart Paisa with Priyanshi\".",
-      "The first revenue. Set up paid consultations on Topmate.",
-      "The collab pipeline. Opened brand and creator collaboration outreach.",
+      "The clarity. Worked out with her what she should be known for: the CA who explains money in plain language, ranks what's worth it and tells you what she'd do in your place.",
+      "The signature formats. Built that position into two series she owns, \"Priyanshi Ranks It\" and \"If I Were Your CA\".",
+      "The complete system. Set up the whole engine from idea to post: research, scripts, shoot plans, editing, covers, captions and publishing. She shows up to record, and the system does the rest.",
+      "The long game. Launched \"Smart Paisa with Priyanshi\", her long-form YouTube channel, so her expertise has room to go deep.",
+      "The business. Turned attention into income with paid consultations on Topmate.",
+      "The next door. Opened brand and creator collaborations, so her growth doesn't depend on the algorithm alone.",
     ],
-    impact: "12–15 reels a month, fully done for her, two signature series, a long-form YouTube channel and paid consultations on Topmate.",
+    impact: "From 5K to 23K followers, with a clear position, two signature series, a long-form channel and paid consultations. Behind it is a complete system she doesn't have to run herself.",
     impactInProgress: false,
     next: "Growing the YouTube channel and turning collaboration outreach into brand partnerships.",
     quote: { text: "10,000 followers in just two weeks.", by: "CA Priyanshi Yadav", approved: false },
-    result: { v: "12–15", k: "reels a month, fully done for her" },
+    result: { v: "5K → 23K", k: "followers, with a complete system behind her" },
     tone: "cream",
   },
   {
@@ -312,14 +314,14 @@ export const CLIENTS: Client[] = [
       "The revival. Reactivated every demo lead that never enrolled.",
       "The shift. Moved the business towards a scalable, online-first model.",
     ],
-    result: "4 strategy sessions a month with our founder",
+    result: "A growth partner in the room: 4 strategy sessions a month with our founder",
     quote: { text: "From the classroom to a thriving online brand.", by: "Chandani Academy", approved: false },
   },
   {
     name: "Karishma Rathod",
     category: "Bridal makeup artist",
     group: "Creators",
-    headline: "We turned a talented artist into a premium bridal brand.",
+    headline: "We became the growth partner behind a premium bridal brand.",
     before: "Leads from boosted reels, low-quality enquiries and income that swung month to month.",
     did: [
       "The repositioning. Moved her from makeup artist to premium bridal brand.",
@@ -328,14 +330,14 @@ export const CLIENTS: Client[] = [
       "The alliances. Mapped partnerships with wedding planners, photographers and studios.",
       "The second engine. Designed a masterclass roadmap as a new revenue line.",
     ],
-    result: "90-day Brand & Revenue Accelerator",
+    result: "A 90-day Brand & Revenue Accelerator: new position, booking system and a second income line",
     quote: { text: "From zero to 15K, and a real business.", by: "Karishma Rathod", approved: false },
   },
   {
     name: "Meher On Money",
     category: "Finance creator",
     group: "Creators",
-    headline: "We rebuilt a finance creator's brand to break the plateau.",
+    headline: "We found out why a finance creator stopped growing, and rebuilt her brand around it.",
     before: "An established finance voice whose growth had flatlined.",
     did: [
       "The diagnosis. Audited every post's reach and engagement to find exactly where growth stalled.",
@@ -343,14 +345,14 @@ export const CLIENTS: Client[] = [
       "The content engine. Delivered a 30-day engine: 20 pieces with hooks and script outlines.",
       "The monetisation base. Laid the foundation for her first product and offer.",
     ],
-    result: "20 precision-built content pieces in 30 days",
+    result: "A full diagnosis, a new position and a 30-day engine to break the plateau",
     quote: { text: "They broke my plateau and took me viral.", by: "Meher On Money", approved: false },
   },
   {
     name: "Priya Jain",
     category: "Fitness coach · Get Fit With Priya",
     group: "Creators",
-    headline: "We turned a fitness creator into a brand owner.",
+    headline: "We helped a fitness creator become a brand owner.",
     before: "An engaged audience, but no programme, offer or lead system.",
     did: [
       "The niche lock. Focused her authority on one clear niche.",
@@ -359,7 +361,7 @@ export const CLIENTS: Client[] = [
       "The automation. Set up processes and basic automation behind the scenes.",
       "The deal desk. Handled inbound paid collaborations and media requests with her.",
     ],
-    result: "90-day done-with-you growth programme",
+    result: "A 90-day done-with-you partnership: niche, programme, lead system and deal desk",
     quote: { text: "They helped me build my own brand.", by: "Priya Jain", approved: false },
   },
   {
@@ -559,7 +561,7 @@ export const RESULTS = [
   { v: 17, suffix: "", prefix: "", k: "institutions brought into one brand system", who: "SNJB, est. 1928", verified: true },
   { v: 8, suffix: "", prefix: "", k: "business functions put on one operating system in 30 days", who: "Bandma", verified: true },
   { v: 3, suffix: "", prefix: "", k: "founder IPs launched for an NRI-focused developer", who: "Nagarsheth Group", verified: true },
-  { v: 20, suffix: "", prefix: "", k: "precision-built content pieces in 30 days, to break a plateau", who: "Meher On Money", verified: true },
+  { v: 23, suffix: "K", prefix: "", k: "followers, up from 5K, for a CA who started out unsure what to post", who: "CA Priyanshi Yadav", verified: true },
   { v: 90, suffix: "-min", prefix: "", k: "signature programme built from a founder's method", who: "Ekoham", verified: true },
 ] as const;
 
@@ -570,7 +572,7 @@ export const RESULTS = [
 export const HERO_PROOF: { who: string; tag: string; big: string; n?: number; k: string }[] = [
   { who: "Audex", tag: "Logistics, B2B", big: "12", n: 12, k: "sales KPIs tracked every week, in a pipeline built from zero" },
   { who: "ContIQ", tag: "AI platform for creators", big: "3", n: 3, k: "deep audits before a single post" },
-  { who: "CA Priyanshi Yadav", tag: "Chartered Accountant", big: "12–15", k: "reels a month, fully done for her" },
+  { who: "Chandani Academy", tag: "Communication training", big: "4", n: 4, k: "strategy sessions a month with our founder, as her growth partner" },
   { who: "Resurgence Capital", tag: "Capital advisory", big: "16", n: 16, k: "LinkedIn posts a month for the firm and its founder" },
   { who: "Spectratix Pharma", tag: "Pharma brand", big: "4", n: 4, k: "growth engines built for one business" },
 ];

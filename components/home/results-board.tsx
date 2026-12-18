@@ -9,6 +9,7 @@ import Image from "next/image";
  * Motion is transform and opacity only; under reduced motion the tile simply fades in with its final number.
  */
 import { useEffect, useId, useRef, useState } from "react";
+import { step } from "@/content/cases";
 
 export type ResultItem = {
   who: string;
@@ -142,9 +143,14 @@ function Tile({ r, i, open, onToggle }: { r: ResultItem; i: number; open: boolea
             <span className="res-plus" aria-hidden="true" />
           </button>
           <ul id={`${id}-did`} className="res-did">
-            {r.did.map((d) => (
-              <li key={d}>{d}</li>
-            ))}
+            {r.did.map((d) => {
+              const [name, text] = step(d);
+              return (
+                <li key={d}>
+                  {name && <strong className="font-semibold">{name}.</strong>} {text}
+                </li>
+              );
+            })}
           </ul>
         </>
       )}
