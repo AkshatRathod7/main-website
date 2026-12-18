@@ -139,6 +139,26 @@ const MOTIFS: Record<SectorKey, () => ReactNode> = {
       </>
     );
   },
+  b2b: () => {
+    // a production line feeding a pipeline: crates on a belt, then a stepped line that climbs to the target
+    const crates = [0, 1, 2, 3];
+    return (
+      <>
+        <Draw path="M10 196 H200" delay={0} w={1.25} />
+        {[30, 70, 110, 150, 190].map((x, i) => (
+          <circle key={x} cx={x} cy="206" r="6" className="pop" style={d(0.1 + i * 0.06)} fill="none" strokeWidth="1.1" />
+        ))}
+        {crates.map((i) => (
+          <rect key={i} x={22 + i * 44} y={196 - 28} width="28" height="28" rx="3" className="rise" style={d(0.3 + i * 0.14)} fill="none" strokeWidth={i === 3 ? 1.75 : 1.25} />
+        ))}
+        <Draw path="M200 182 H226 V148 H252 V112 H278 V70 H306" delay={0.9} acc w={2} />
+        <circle cx="306" cy="70" r="7" className="pop acc-fill pulse" style={d(1.7)} />
+        {[60, 100, 140, 180].map((y, i) => (
+          <line key={y} x1="214" x2="310" y1={y} y2={y} className="fade grid" style={d(0.6 + i * 0.05)} strokeWidth="1" />
+        ))}
+      </>
+    );
+  },
   events: () => (
     <>
       <circle cx="252" cy="58" r="24" className="pop acc-ring" style={d(0.2)} fill="none" strokeWidth="1.75" />

@@ -15,23 +15,28 @@ import { useEffect, useState } from "react";
 import { Headline } from "@/components/ui/headline";
 import { useInView } from "@/lib/use-in-view";
 import { CCC, CLIENT_LOGOS, CLIENT_PHOTOS } from "@/content/site";
-import { CLIENTS } from "@/content/cases";
+import { ROSTER } from "@/content/cases";
 
 const STEP = 5200; // ms each C stays lit while the cycle runs
 
 type Proof = { who: string; fact: string; photo?: string; logo?: { src: string; w: number; h: number } };
 
-/** One stated client fact per C, looked up by name so it can never drift from the content file. */
-function proofFor(name: string, pick: (c: (typeof CLIENTS)[number]) => string | undefined): Proof | null {
-  const c = CLIENTS.find((x) => x.name === name);
-  const fact = c && pick(c);
-  if (!c || !fact) return null;
-  return { who: c.name, fact, photo: CLIENT_PHOTOS[c.name], logo: CLIENT_LOGOS[c.name] };
+/** The person behind a brand, for the face on the card. */
+const FACE: Record<string, string> = { "Nagarsheth Group": "Dhaval Upendrakumar", "StrongHer After 40": "Meghna Dharamsey" };
+
+/**
+ * One client fact per C, in a short form for the card. It only shows while the client's own entry in
+ * content/cases.ts still says it (`needle`), so it can't drift from the content file.
+ */
+function proofFor(name: string, needle: string, fact: string): Proof | null {
+  const c = ROSTER.find((x) => x.name === name);
+  if (!c || !c.did.some((d) => d.includes(needle))) return null;
+  return { who: c.name, fact, photo: CLIENT_PHOTOS[c.name] ?? CLIENT_PHOTOS[FACE[c.name] ?? ""], logo: CLIENT_LOGOS[c.name] };
 }
 const PROOFS: (Proof | null)[] = [
-  proofFor("Prustlr", (c) => c.did.find((d) => d.startsWith("Reels"))),
-  proofFor("Dhaval Upendrakumar", (c) => c.did.find((d) => d.includes("community"))),
-  proofFor("Meher On Money", (c) => c.did.find((d) => d.includes("upGrad"))),
+  proofFor("Nagarsheth Group", "4 content pillars", "4 content pillars aimed at NRI buyers"),
+  proofFor("StrongHer After 40", "weekly challenges", "An accountability community with weekly challenges"),
+  proofFor("Nagarsheth Group", "Chintan Vasani", "An experiential podcast with creator Chintan Vasani"),
 ];
 
 // The drawing is 400×440 with the core at (200, 248). Each C has an orbit that passes through the point
@@ -255,7 +260,7 @@ export function GrowthEngine() {
               </div>
               <div className="min-w-0">
                 <p className="pe-k">Content</p>
-                <p className="pe-v">One reel, 169K views</p>
+                <p className="pe-v">Posts people save and share</p>
               </div>
             </div>
 

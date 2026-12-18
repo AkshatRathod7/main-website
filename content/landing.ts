@@ -230,7 +230,7 @@ export const LANDINGS: Landing[] = [
         h2: "Colleges and institutions",
         paras: [
           "Pune is an education city. Many of its colleges and institutes have a reputation that their brand and website don't yet show. Families now judge an institution online long before they visit a campus.",
-          "This is work we have done. We rebranded SNJB, a Maharashtra college group founded in 1928, across its institutions: a new logo, a colour and type system, centenary emblems, and online growth through the CCC engine. We have also worked with Entrelogy Business School and PharmaGyan Academy.",
+          "This is work we have done. SNJB, a Maharashtra group of 17 institutions founded in 1928, ran as separate brands, and not one of its 12 web pages could capture an enquiry. We audited every institute, built one brand system for all 17 and planned its centenary to 2028. In Pune, we designed an invite-only founder event for Entrelogy Business School to fill its programmes.",
         ],
         links: [{ href: "/what-we-do/institutions", label: "Branding and growth for institutions" }],
       },
@@ -378,8 +378,8 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: the SNJB rebrand",
         paras: [
-          "SNJB is a group of colleges founded in 1928. Its brand needed to reflect the quality and ambition of the institutions behind it. We rebuilt the brand end to end, across the group, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic.",
-          "The work covered a new logo inspired by knowledge and learning, the colour palette and typography system, \"100 Years Legacy\" centenary emblems, and the group's tagline brought to life: Vision through Knowledge. Life through Character. Online growth runs through the CCC framework. The rollout is in progress across the group.",
+          "SNJB is a group of 17 institutions founded in 1928, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic. Each institution ran as its own brand. Outside Nashik, the group was seen as a backup choice. And not one of its 12 web pages could capture an enquiry.",
+          "We benchmarked SNJB on a 25-point institutional growth framework, took apart every institute web page (4 platforms, 35+ broken links, zero enquiry forms) and audited every institute on the ground with principals, HODs and faculty. Then we built one master brand for all 17: logo system, palette, typography and brand book, with the tagline Vision through Knowledge. Life through Character. We created the ANEKANT centenary identity, a trademark plan and a roadmap to 2028, and ran a Student Development Program for the Polytechnic. The rollout is in progress across the group.",
         ],
       },
       {
@@ -443,8 +443,8 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: Nagarsheth Group",
         paras: [
-          "Nagarsheth Group is a heritage real estate developer in Daman and Diu. The founder, Dhaval Upendrakumar, had a strong story that was not yet working as an asset. Our mandate was to build the founder's complete brand and run the CCC growth engine alongside it.",
-          "We built founder positioning, a content strategy with a purpose behind every post, brand collaborations that opened new doors, and an engaged community around his work. The CCC system included a creator experience in Diu. The engine is live and building through the season.",
+          "Nagarsheth Group is a heritage developer in Diu and Daman whose story goes back to the 1800s, selling to NRI buyers in Mumbai, London and beyond. The founder, Dhaval Upendrakumar, had no clear position online, posts came in bursts, and enquiries could slip through the website.",
+          "We positioned Dhaval as the Diu & Daman expert NRI buyers can trust, on 4 content pillars, and ran a 3-day shoot and a daily publishing rhythm from one shared tracker. We landed an experiential podcast with creator Chintan Vasani, launched 3 founder IPs in one season (Ponto de Vista, Beyond Wealth and Decoding Real Estate) and hosted the BNC Real Estate Room in Mumbai. We also designed an NRI lead system: a buyer registers in a minute and gets an instant WhatsApp reply in their own time zone.",
         ],
       },
       {

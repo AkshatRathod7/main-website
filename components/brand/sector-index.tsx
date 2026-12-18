@@ -5,10 +5,10 @@ import Image from "next/image";
  * Our work, as one experience (home). Styles: styles/home-b.css (.ow-*).
  *
  *   1. A count line, computed from the content files: clients, industries, case studies.
- *   2. The eight industries are the way in: one row of tabs.
+ *   2. The industries are the way in: one row of tabs.
  *   3. The chosen industry: its motif and headline fact on a dark band, then its clients as tiles (face or
- *      logo and name) beside one detail panel for the client you pick: result, what we did, and the link to
- *      the full story where a case study exists.
+ *      logo and name) beside one detail panel for the client you pick: headline, proof line, the challenge,
+ *      what we did (step names in bold), and the link to the full story where a case study exists.
  *   4. "Also worked with": the names that have no write-up yet, as one quiet line.
  *
  * Nothing auto-plays and nothing is hidden behind a timer. Everything shown comes from content/cases.ts,
@@ -17,7 +17,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { SECTORS } from "@/content/sectors";
-import { ALSO_WORKED_WITH, CASES, ROSTER, type RosterEntry } from "@/content/cases";
+import { ALSO_WORKED_WITH, CASES, ROSTER, step, type RosterEntry } from "@/content/cases";
 import { CLIENT_LOGOS, CLIENT_PHOTOS } from "@/content/site";
 import { useInView } from "@/lib/use-in-view";
 import { CountUp } from "./motion";
@@ -41,7 +41,7 @@ const BY_NAME = new Map(ROSTER.map((r) => [norm(r.name), r]));
 /** The person behind a brand, as cases.ts states it (case challenge and quote attribution). Used for the face only. */
 const FACE_OF: Record<string, string> = {
   "Nagarsheth Group": "Dhaval Upendrakumar",
-  "Strongher After 40": "Meghna Dharamsey",
+  "StrongHer After 40": "Meghna Dharamsey",
 };
 
 function entry(name: string): Entry {
@@ -184,14 +184,25 @@ export function OurWork() {
               <div key={chosen.name} className="owx-detail-in">
                 <p className="owx-cat">{r?.category ?? chosen.via?.owner ?? s.name}</p>
                 <p className="owx-who">{chosen.name}</p>
+                {r?.headline && <p className="owx-headline">{r.headline}</p>}
                 {r?.result ? <p className="owx-result">{r.result}</p> : !r && <p className="owx-result">{factOf(chosen)}</p>}
                 {r && (
                   <>
+                    {r.before && (
+                      <p className="owx-before">
+                        <span className="owx-before-h">The challenge.</span> {r.before}
+                      </p>
+                    )}
                     <p className="owx-did-h">What we did</p>
                     <ul className="owx-did">
-                      {r.did.map((d) => (
-                        <li key={d}>{d}</li>
-                      ))}
+                      {r.did.map((d) => {
+                        const [name, text] = step(d);
+                        return (
+                          <li key={d}>
+                            {name && <strong className="owx-step">{name}.</strong>} {text}
+                          </li>
+                        );
+                      })}
                     </ul>
                   </>
                 )}

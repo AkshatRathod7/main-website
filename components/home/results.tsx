@@ -44,7 +44,7 @@ export function HomeResults({ quotes = [] }: { quotes?: { text: string; by: stri
           id="proof-h"
           kicker="What the work has done"
           lines={items.length ? ["Real businesses.", "Real numbers."] : ["What clients say."]}
-          intro="A few results from client work so far, from our client records."
+          intro="Every number here comes from our audits, proposals and client records."
         />
         {items.length > 0 && <ResultsBoard items={items} />}
         {quotes.length > 0 && (

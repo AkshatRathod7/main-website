@@ -3,7 +3,7 @@
  * Honesty rule (same as cases.ts): every proof line is a figure or fact already stated in the client docs.
  * No invented numbers; a sector without a stated figure shows what was done instead.
  */
-export type SectorKey = "education" | "realestate" | "wellness" | "creators" | "finance" | "tech" | "events" | "consumer";
+export type SectorKey = "education" | "realestate" | "wellness" | "creators" | "finance" | "tech" | "b2b" | "events" | "consumer";
 
 export type Sector = {
   key: SectorKey;
@@ -17,58 +17,65 @@ export const SECTORS: Sector[] = [
   {
     key: "education",
     name: "Education",
-    line: "Institutions with a century behind them, and students ahead.",
-    clients: ["SNJB", "Entrelogy Business School", "Chandani Academy", "PharmaGyan Academy"],
-    proof: { v: "1928", k: "A century-old college group, rebranded for its next hundred years", who: "SNJB" },
+    line: "Institutions with a century behind them, and the founders and students ahead.",
+    clients: ["SNJB", "Entrelogy Business School", "Chandani Academy"],
+    proof: { v: "17", k: "institutions brought into one brand system", who: "SNJB" },
   },
   {
     key: "realestate",
     name: "Real estate",
-    line: "Heritage developers, told as well as they build.",
+    line: "Heritage developers, positioned for the buyers who matter most.",
     clients: ["Nagarsheth Group"],
-    proof: { v: "Diu · Daman", k: "A founder's story turned into the developer's strongest asset", who: "Nagarsheth Group" },
+    proof: { v: "3", k: "founder IPs launched in one season", who: "Nagarsheth Group" },
   },
   {
     key: "wellness",
     name: "Health & wellness",
-    line: "Coaches and brands people trust with their bodies.",
-    clients: ["Strongher After 40", "Ekoham", "Yogsadhak", "Priya Jain"],
-    proof: { v: "169K", k: "views on one reel, from a dormant page", who: "Yogsadhak" },
+    line: "Coaches and studios whose expertise is now something people can buy.",
+    clients: ["Ekoham", "StrongHer After 40", "Yogsadhak", "Priya Jain"],
+    proof: { v: "90-min", k: "signature programme built from a founder's method", who: "Ekoham" },
   },
   {
     key: "creators",
     name: "Creators & experts",
-    line: "People with something to teach, finally heard.",
-    clients: ["Karishma Rathod", "Meher On Money", "CA Priyanshi Yadav", "Dhaval Upendrakumar", "Meghna Dharamsey", "Will Power Star"],
-    proof: { v: "3C", k: "Content, Collaboration, Community: a personal brand grown end to end", who: "Dhaval Upendrakumar" },
+    line: "Experts turned into businesses, not just bigger pages.",
+    clients: ["CA Priyanshi Yadav", "Karishma Rathod", "Meher On Money", "Will Power Star"],
+    proof: { v: "12–15", k: "reels a month, fully done for a Chartered Accountant", who: "CA Priyanshi Yadav" },
   },
   {
     key: "finance",
     name: "Finance",
-    line: "Money businesses that look as sound as they are.",
-    clients: ["Resurgence Capital", "Meher On Money", "CA Priyanshi Yadav"],
-    proof: { v: "10K", k: "followers in two weeks for a Chartered Accountant", who: "CA Priyanshi Yadav" },
+    line: "Firms and finance voices, given a presence as strong as their advice.",
+    clients: ["Resurgence Capital", "CA Priyanshi Yadav", "Meher On Money"],
+    proof: { v: "16", k: "LinkedIn posts a month for a capital firm and its founder", who: "Resurgence Capital" },
   },
   {
     key: "tech",
     name: "Tech & AI",
-    line: "Products taken from first idea to first users.",
-    clients: ["ContIQ", "Mengo"],
-    proof: { v: "14", k: "the age of Mengo's founder. We helped build his AI co-founder from scratch", who: "Mengo" },
+    line: "Products made clear enough to sell.",
+    clients: ["ContIQ", "Kodly", "Mengo"],
+    proof: { v: "3", k: "deep audits before a single post", who: "ContIQ" },
+  },
+  {
+    key: "b2b",
+    name: "Industrial & B2B",
+    line: "Operators with deep expertise and no system around it. Until now.",
+    clients: ["Bandma", "Audex"],
+    proof: { v: "8", k: "business functions systemised in 30 days", who: "Bandma" },
   },
   {
     key: "events",
-    name: "Sport & events",
-    line: "Experiences people travel for.",
-    clients: ["Oceanman Goa", "Mumbai 10K Challenge", "Entrelogy Business School", "Will Power Star", "Redefined"],
-    proof: { v: "Taj", k: "among the sponsors brought to an open-water swim in Goa", who: "Oceanman Goa" },
+    name: "Sport, events & community",
+    line: "Events and communities built to run again, and to run bigger.",
+    clients: ["Oceanman Goa", "Pickle Palooza 2.0", "Mumbai 10K Challenge", "Redefined", "Entrelogy Business School", "Will Power Star"],
+    proof: { v: "20+", k: "brands pitched with tailored proposals", who: "Pickle Palooza 2.0" },
   },
   {
     key: "consumer",
     name: "Consumer brands",
-    line: "Products that deserve a shelf, and a feed.",
-    clients: ["Supremm Bhagar", "Prustlr", "Audex", "Spectratix Pharma", "Eureka Forbes", "Bandma"],
-    proof: { v: "From zero", k: "pages grown from scratch, rebrands and a lead system that runs itself", who: "Supremm Bhagar · Audex" },
+    line: "Brands people buy, given a story and a system behind it.",
+    clients: ["Spectratix Pharma", "Eureka Forbes", "Prustlr", "Supremm Bhagar"],
+    proof: { v: "4", k: "growth engines built for one pharma business", who: "Spectratix Pharma" },
   },
 ];
 
@@ -81,4 +88,7 @@ export const SECTOR_OF: Record<string, SectorKey> = {
   "Financial services": "finance",
   "Health and fitness": "wellness",
   Wellness: "wellness",
+  Manufacturing: "b2b",
+  Logistics: "b2b",
+  "Tech & AI": "tech",
 };
