@@ -47,7 +47,7 @@ export const SECTORS: Sector[] = [
     name: "Finance",
     line: "Firms and finance voices, given a presence as strong as their advice.",
     clients: ["Resurgence Capital", "CA Priyanshi Yadav", "Meher On Money"],
-    proof: { v: "16", k: "LinkedIn posts a month for a capital firm and its founder", who: "Resurgence Capital" },
+    proof: { v: "Rescued", k: "a capital firm's lost domain, now home to a website built from scratch in code", who: "Resurgence Capital" },
   },
   {
     key: "tech",

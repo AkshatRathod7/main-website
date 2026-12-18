@@ -171,7 +171,7 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Industries we have worked in",
         paras: [
-          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we built a website for Resurgence Capital. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
+          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we recovered Resurgence Capital's lost domain and built its website from scratch in code. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
         ],
         links: [
           { href: "/what-we-do/real-estate", label: "Founder branding for real estate" },
