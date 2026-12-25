@@ -68,6 +68,42 @@ function DecisionTable({ rows }: { rows: { decision: string; decides: string; yo
   );
 }
 
+/** Side-by-side comparison. The first column names each row. */
+function CompareTable({ columns, rows, note }: { columns: string[]; rows: string[][]; note?: string }) {
+  return (
+    <figure className="wide my-12">
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-left text-body-sm leading-[1.4]">
+          <thead>
+            <tr className="border-b border-[var(--c-ink)]">
+              {columns.map((h, i) =>
+                h ? (
+                  <th key={h} scope="col" className="pb-3 pr-3 align-bottom sm:pr-6 font-mono text-[11px] font-normal uppercase tracking-[0.12em] text-[var(--c-ink-muted)]">
+                    {h}
+                  </th>
+                ) : (
+                  <td key={i} />
+                ),
+              )}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([head, ...cells]) => (
+              <tr key={head} className="border-b border-[var(--c-line-paper)]">
+                <th scope="row" className="py-4 pr-3 sm:pr-6 align-top font-medium">{head}</th>
+                {cells.map((cell, i) => (
+                  <td key={i} className="py-4 pr-3 sm:pr-6 align-top">{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {note && <figcaption className="mt-3 text-body-sm text-[var(--c-ink-muted)]">{note}</figcaption>}
+    </figure>
+  );
+}
+
 function Aside({ title, children }: { title: string; children: ReactNode }) {
   return (
     <aside className="my-14 border-l-2 border-[var(--c-brass-deep)] bg-[var(--c-paper-2)] px-6 py-6 sm:px-8">
@@ -92,5 +128,6 @@ export const mdxComponents: MDXComponents = {
     href.startsWith("/") ? <Link href={href}>{children}</Link> : <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>,
   EscalationTimeline,
   DecisionTable,
+  CompareTable,
   Aside,
 };
