@@ -7,17 +7,17 @@ const STAGES = CONTACT.stages as unknown as [string, ...string[]];
 export const contactSchema = z.object({
   name: z.string().trim().min(2, "Your name, please.").max(80, "That’s longer than we expected. 80 characters max."),
   email: z.string().trim().toLowerCase().email("That email doesn’t look complete."),
-  company: z.string().trim().min(2, "Which business is this about?").max(120),
+  company: z.string().trim().min(2, "Which business is this about?").max(120, "120 characters max."),
   phone: z
     .string()
     .trim()
-    .max(20)
+    .max(20, "Use 10–15 digits, country code optional.")
     .optional()
     .transform((v) => (v ? v.replace(/[^\d+]/g, "") : undefined))
     .refine((v) => !v || /^\+?\d{10,15}$/.test(v), "Use 10–15 digits, country code optional."),
-  stage: z.enum(STAGES, { errorMap: () => ({ message: "Pick the one closest to where your business is today." }) }),
+  stage: z.enum(STAGES, { error: "Pick the one closest to where your business is today." }),
   budget: z.string().trim().max(60).optional(),
-  consent: z.literal(true, { errorMap: () => ({ message: "Tick this so we can reply to you." }) }),
+  consent: z.literal(true, { error: "Tick this so we can reply to you." }),
   message: z
     .string()
     .trim()
