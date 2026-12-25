@@ -5,6 +5,7 @@ import { Wordmark } from "./nav";
 import { FooterFloor } from "./footer-grow";
 import { FOUNDER_SOCIAL, SOCIAL } from "@/lib/site";
 import { LANDING_LINKS } from "@/content/landing";
+import { SERVICES } from "@/content/services";
 
 /**
  * Footer: charcoal floor, the brand line, the index, contact, then the wordmark set large as a sign-off.
@@ -29,8 +30,9 @@ const COLUMNS = [
       { href: "/contact", label: "Contact" },
     ],
   },
+  { title: "Services", links: SERVICES.map((s) => ({ href: `/what-we-do/${s.slug}`, label: s.name })) },
   { title: "Ways in", links: LANDING_LINKS },
-] as const;
+];
 
 const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "grow@dreamsvin.com";
 const WHATSAPP = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
@@ -51,7 +53,7 @@ export function Footer({ className }: { className?: string }) {
     <footer data-tone="ink" className={cn("relative overflow-hidden", className)}>
       <div className="container-ds pt-section-sm">
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-12">
-          <div className="col-span-2 flex flex-col gap-5 md:col-span-3">
+          <div className="col-span-2 flex flex-col gap-5 md:col-span-7">
             <Wordmark height={20} className="self-start" />
             <p className="max-w-[26ch] font-display text-heading-md font-bold text-fg">
               Business architects and growth partners.
@@ -62,7 +64,7 @@ export function Footer({ className }: { className?: string }) {
           </div>
 
           {COLUMNS.map((col) => (
-            <nav key={col.title} aria-label={col.title} className="col-span-1 md:col-span-2">
+            <nav key={col.title} aria-label={col.title} className="col-span-1 md:order-last md:col-span-3">
               <p className="label-mono mb-3 text-fg-subtle">{col.title}</p>
               <ul className="flex flex-col">
                 {col.links.map((l) => (
@@ -77,7 +79,7 @@ export function Footer({ className }: { className?: string }) {
             </nav>
           ))}
 
-          <div className="col-span-2 flex flex-col gap-1 md:col-span-3">
+          <div className="col-span-2 flex flex-col gap-1 md:col-span-5">
             <p className="label-mono mb-2 text-fg-subtle">Contact</p>
             <CopyEmail email={EMAIL} />
             {WHATSAPP && (

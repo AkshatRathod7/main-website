@@ -70,5 +70,6 @@ export async function getInsight(slug: string) {
   }
 }
 
+/** Shown in India time, so a build server on UTC never prints the day before. */
 export const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00+05:30`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  new Date(`${iso}T00:00:00+05:30`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });

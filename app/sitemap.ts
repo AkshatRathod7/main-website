@@ -16,10 +16,10 @@ const FIXED: { path: string; updated: string; priority: number; changeFrequency:
   { path: "/about", updated: "2026-11-25", priority: 0.8, changeFrequency: "monthly" },
   { path: "/health-check", updated: "2026-11-11", priority: 0.6, changeFrequency: "monthly" },
   { path: "/insights", updated: "2026-11-11", priority: 0.7, changeFrequency: "weekly" },
-  { path: "/contact", updated: "2026-11-11", priority: 0.7, changeFrequency: "yearly" },
+  { path: "/contact", updated: "2026-12-25", priority: 0.7, changeFrequency: "yearly" },
   { path: "/accessibility", updated: "2026-11-11", priority: 0.3, changeFrequency: "yearly" },
 ];
-const SERVICES_UPDATED = "2026-11-25";
+const SERVICES_UPDATED = "2026-12-25";
 const CASES_UPDATED = "2026-11-11";
 
 const url = (path: string) => `${SITE_URL}${path === "/" ? "" : path}`;

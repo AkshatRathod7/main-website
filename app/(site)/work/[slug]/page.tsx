@@ -3,13 +3,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { pageMetadata, JsonLd, graph, breadcrumbNode } from "@/lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbNode, caseNode, organizationNode } from "@/lib/seo";
 import { Headline } from "@/components/ui/headline";
 import { ButtonLink } from "@/components/ui/button";
 import { Reveal } from "@/components/brand/motion";
 import { CaseCard, FinalCta, Kicker } from "@/components/brand/sections";
 import { CASES, caseBySlug, showQuote } from "@/content/cases";
 import { PRIMARY_CTA } from "@/content/site";
+import { serviceForCase } from "@/content/services";
 
 /** Descriptions stay within the 155 characters search results show. */
 const clip = (t: string, n = 155) => (t.length <= n ? t : `${t.slice(0, t.lastIndexOf(" ", n - 1))}…`);
@@ -30,6 +31,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   if (!c) notFound();
   const idx = CASES.findIndex((x) => x.slug === c.slug);
   const related = [CASES[(idx + 1) % CASES.length], CASES[(idx + 2) % CASES.length]];
+  const service = serviceForCase(c.slug);
 
   const blocks = [
     { k: "Challenge", v: c.challenge },
@@ -41,7 +43,12 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       <JsonLd
         data={graph(breadcrumbNode([
           { name: c.client, path: `/work/${c.slug}` },
-        ]))}
+        ]), organizationNode(), caseNode({
+          client: c.client,
+          title: `${c.client} Case Study: ${c.focus}`,
+          description: clip(`${c.line} ${c.mandate}`),
+          path: `/work/${c.slug}`,
+        }))}
       />
       <section aria-labelledby="page-h" className="hero pb-section-sm pt-[calc(var(--nav-height)+clamp(2.5rem,6vw,5rem))]">
         <span aria-hidden="true" className="hero-glow" />
@@ -124,6 +131,15 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               <h2 className="label-mono text-accent-text">What's next</h2>
               <p className="mt-4 text-body-lg text-fg-muted">{c.next}</p>
             </section>
+
+            {service && (
+              <p className="pb-10 text-body-lg text-fg-muted">
+                The service behind this work:{" "}
+                <Link href={`/what-we-do/${service.slug}`} className="font-semibold text-fg underline decoration-line-strong underline-offset-[0.22em] hover:text-accent-text">
+                  {service.name}
+                </Link>
+              </p>
+            )}
 
             {showQuote(c.quote) && (
               <figure className="rounded-[12px] bg-coral p-8 text-charcoal md:p-12">

@@ -167,6 +167,20 @@ export const articleNode = ({ title, description, path, published, modified }: {
   mainEntityOfPage: `${SITE}${path}`,
 });
 
+/** A case study: an Article by DreamSVin about the client. No dates, because none are shown on the page. */
+export const caseNode = ({ client, title, description, path }: { client: string; title: string; description: string; path: string }) => ({
+  "@type": "Article",
+  "@id": `${SITE}${path}#article`,
+  headline: title,
+  description,
+  inLanguage: "en-IN",
+  about: { "@type": "Thing", name: client },
+  author: { "@id": ORG_ID },
+  publisher: { "@id": ORG_ID },
+  image: `${SITE}${path}/opengraph-image`,
+  mainEntityOfPage: `${SITE}${path}`,
+});
+
 export const websiteNode = () => ({
   "@type": "WebSite",
   "@id": WEBSITE_ID,
