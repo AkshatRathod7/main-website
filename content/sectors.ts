@@ -40,14 +40,14 @@ export const SECTORS: Sector[] = [
     name: "Creators & experts",
     line: "We don't just post for creators. We're the growth partner behind the page: the clarity, the system and the business.",
     clients: ["CA Priyanshi Yadav", "Karishma Rathod", "Meher On Money", "Will Power Star"],
-    proof: { v: "5K → 23K", k: "followers for a CA who started out unsure what to post, with a complete system behind her", who: "CA Priyanshi Yadav" },
+    proof: { v: "5K → 23K", k: "followers for a CA with a complete system behind her", who: "CA Priyanshi Yadav" },
   },
   {
     key: "finance",
     name: "Finance",
     line: "Firms and finance voices, given a presence as strong as their advice.",
     clients: ["Resurgence Capital", "CA Priyanshi Yadav", "Meher On Money"],
-    proof: { v: "Rescued", k: "a capital firm's lost domain, now home to a website built from scratch in code", who: "Resurgence Capital" },
+    proof: { v: "Secured", k: "a capital firm's domain, now home to a website built from scratch in code", who: "Resurgence Capital" },
   },
   {
     key: "tech",

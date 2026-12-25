@@ -196,7 +196,7 @@ export const LANDINGS: Landing[] = [
       { q: "What is the 3C growth model?", a: "It is DreamSVin's approach to growing founder-led businesses through Content, Community and Collaborations. We also call it the CCC engine." },
       { q: "Is it the same as social media marketing?", a: "No. Social media is one place where content appears. The model also covers the community around your business and the partners who introduce you to new people." },
       { q: "Do we need all three Cs from the first day?", a: "No. The diagnosis shows which one is the gap. We start there and add the others as the plan moves." },
-      { q: "Does it work for colleges and institutions?", a: "Yes, once the foundation is in place. With SNJB, a Maharashtra group founded in 1928, we started there: one brand system for 17 institutions, and a plan to fix the gaps that were losing enquiries." },
+      { q: "Does it work for colleges and institutions?", a: "Yes, once the foundation is in place. With SNJB, a Maharashtra group founded in 1928, we started there: one brand system for 17 institutions, and a plan that puts the enquiry path first." },
     ],
     cta: { title: "Find out which C is missing.", copy: "Book a free consultation. We'll look at how opportunities reach you today and where to start." },
   },
@@ -236,7 +236,7 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Industries we have worked in",
         paras: [
-          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we recovered Resurgence Capital's lost domain and built its website from scratch in code. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
+          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we secured Resurgence Capital's domain and built its website from scratch in code. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
         ],
         links: [
           { href: "/what-we-do/real-estate", label: "Founder branding for real estate" },
@@ -295,7 +295,7 @@ export const LANDINGS: Landing[] = [
         h2: "Colleges and institutions",
         paras: [
           "Pune is an education city. Many of its colleges and institutes have a reputation that their brand and website don't yet show. Families now judge an institution online long before they visit a campus.",
-          "This is work we have done. SNJB, a Maharashtra group of 17 institutions founded in 1928, ran as separate brands, and not one of its 12 web pages could capture an enquiry. We audited every institute, built one brand system for all 17 and planned its centenary to 2028. In Pune, we designed an invite-only founder event for Entrelogy Business School to fill its programmes.",
+          "This is work we have done. SNJB, a Maharashtra group of 17 institutions founded in 1928, was ready for one brand that carries the strength of the whole group. We audited every institute, built one brand system for all 17 and planned its centenary to 2028. In Pune, we designed an invite-only founder event for Entrelogy Business School to fill its programmes.",
         ],
         links: [{ href: "/what-we-do/institutions", label: "Branding and growth for institutions" }],
       },
@@ -443,8 +443,8 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: the SNJB rebrand",
         paras: [
-          "SNJB is a group of 17 institutions founded in 1928, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic. Each institution ran as its own brand. Outside Nashik, the group was seen as a backup choice. And not one of its 12 web pages could capture an enquiry.",
-          "We benchmarked SNJB on a 25-point institutional growth framework, took apart every institute web page (4 platforms, 35+ broken links, zero enquiry forms) and audited every institute on the ground with principals, HODs and faculty. Then we built one master brand for all 17: logo system, palette, typography and brand book, with the tagline Vision through Knowledge. Life through Character. We created the ANEKANT centenary identity, a trademark plan and a roadmap to 2028, and ran a Student Development Program for the Polytechnic. The rollout is in progress across the group.",
+          "SNJB is a group of 17 institutions founded in 1928, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic. Each had grown its own identity. With the centenary coming in 2028, the next step was one brand that carries its full strength well beyond Nashik, and web pages that make it easy for students to enquire.",
+          "We benchmarked SNJB on a 25-point institutional growth framework, reviewed 12 institute web pages across 4 platforms and audited every institute on the ground with principals, HODs and faculty. Then we built one master brand for all 17: logo system, palette, typography and brand book, with the tagline Vision through Knowledge. Life through Character. We created the ANEKANT centenary identity, a trademark plan and a roadmap to 2028, and ran a Student Development Program for the Polytechnic. The rollout is in progress across the group.",
         ],
       },
       {
@@ -508,7 +508,7 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: Nagarsheth Group",
         paras: [
-          "Nagarsheth Group is a heritage developer in Diu and Daman whose story goes back to the 1800s, selling to NRI buyers in Mumbai, London and beyond. The founder, Dhaval Upendrakumar, had no clear position online, posts came in bursts, and enquiries could slip through the website.",
+          "Nagarsheth Group is a heritage developer in Diu and Daman whose story goes back to the 1800s, selling to NRI buyers in Mumbai, London and beyond. The next step was to put founder Dhaval Upendrakumar at the front of that story, with a steady publishing rhythm and a smooth path from interest to enquiry.",
           "We positioned Dhaval as the Diu & Daman expert NRI buyers can trust, on 4 content pillars, and ran a 3-day shoot and a daily publishing rhythm from one shared tracker. We landed an experiential podcast with creator Chintan Vasani, launched 3 founder IPs in one season (Ponto de Vista, Beyond Wealth and Decoding Real Estate) and hosted the BNC Real Estate Room in Mumbai. We also designed an NRI lead system: a buyer registers in a minute and gets an instant WhatsApp reply in their own time zone.",
         ],
       },
