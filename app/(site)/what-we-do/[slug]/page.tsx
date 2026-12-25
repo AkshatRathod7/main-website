@@ -3,7 +3,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { pageMetadata, JsonLd, graph, breadcrumbNode, organizationNode, serviceNode } from "@/lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbNode, faqNode, organizationNode, serviceNode } from "@/lib/seo";
 import { Reveal } from "@/components/brand/motion";
 import { BrandIcon } from "@/components/brand/icons";
 import { CaseCard, FinalCta, Head, PageHero } from "@/components/brand/sections";
@@ -38,9 +38,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           ]),
           organizationNode(),
           serviceNode({ name: s.name, description: `${s.headline} ${s.opening}`, path: `/what-we-do/${s.slug}`, serviceType: s.name }),
+          faqNode(s.faq.map((f) => ({ q: f.q, text: f.a }))),
         )}
       />
-      <PageHero kicker={`${stage.name} · ${s.name}`} lines={[s.headline]} sub={s.opening} icon={s.icon} />
+      {/* The H1 names the service; the headline from the copy doc leads the line below it. */}
+      <PageHero kicker={stage.name} lines={[s.name]} sub={`${s.headline} ${s.opening}`} icon={s.icon} />
 
       {/* Who it's for + what you get */}
       <section aria-labelledby="for-h" className="py-section-sm">
@@ -111,6 +113,21 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
       )}
+
+      {/* Questions */}
+      <section aria-labelledby="faq-h" className="py-section-sm">
+        <div className="container-ds grid gap-10 md:grid-cols-12">
+          <h2 id="faq-h" className="text-display-md md:col-span-4">Questions</h2>
+          <dl className="border-b border-line md:col-span-8">
+            {s.faq.map((f) => (
+              <div key={f.q} className="border-t border-line py-6">
+                <dt className="font-display text-heading-sm font-bold">{f.q}</dt>
+                <dd className="mt-3 max-w-measure text-body-lg text-fg-muted">{f.a}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
 
       <nav aria-label="Next service" className="bg-bg-raised">
         <Link href={`/what-we-do/${next.slug}`} className="group container-ds flex min-h-24 items-center justify-between gap-6 py-8 focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-focus">

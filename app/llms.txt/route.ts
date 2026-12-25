@@ -29,7 +29,7 @@ export function GET() {
     `Every engagement runs as a [90-day Growth Sprint](${SITE}/90-day-growth-sprint):`,
     ...SPRINT.map((p) => `- ${p.days}, ${p.title}: ${p.short}`),
     "",
-    `Growth runs on the CCC engine: ${CCC.parts.map((p) => p.k).join(", ")}. ${CCC.copy}`,
+    `Growth runs on the [3C growth model, also called the CCC engine](${SITE}/ccc-growth-model): ${CCC.parts.map((p) => p.k).join(", ")}. ${CCC.copy}`,
     "",
     "## Where",
     `- Based in Mumbai, Maharashtra, India: [growth consultant in Mumbai](${SITE}/business-growth-consultant-mumbai)`,

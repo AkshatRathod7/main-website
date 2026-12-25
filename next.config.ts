@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
       { source: "/approach", destination: "/#how-we-work", permanent: true },
       { source: "/systems", destination: "/#what-we-do", permanent: true },
       { source: "/systems/:path*", destination: "/#what-we-do", permanent: true },
+      // From the site before this one; still listed in search (Dec 2026 audit). Its title was just the brand name.
+      { source: "/blank-3", destination: "/", permanent: true },
       { source: "/styleguide", destination: "/", permanent: false },
     ];
   },
