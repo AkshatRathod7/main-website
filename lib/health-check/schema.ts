@@ -18,14 +18,14 @@ const whatsapp = z
   });
 
 export const leadSchema = z.object({
-  name: z.string({ required_error: "Enter your name." }).trim().min(2, "Enter your name.").max(80),
-  company: z.string({ required_error: "Enter your company’s name." }).trim().min(2, "Enter your company’s name.").max(120),
-  role: z.enum(ROLES, { errorMap: () => ({ message: "Choose the role closest to yours." }) }),
-  email: z.string({ required_error: "Enter an email address we can send your report to." }).trim().toLowerCase().email("Enter an email address we can send your report to."),
+  name: z.string({ error: "Enter your name." }).trim().min(2, "Enter your name.").max(80, "80 characters max."),
+  company: z.string({ error: "Enter your company’s name." }).trim().min(2, "Enter your company’s name.").max(120, "120 characters max."),
+  role: z.enum(ROLES, { error: "Choose the role closest to yours." }),
+  email: z.string({ error: "Enter an email address we can send your report to." }).trim().toLowerCase().email("Enter an email address we can send your report to."),
   whatsapp: whatsapp.optional().default(""),
-  teamSize: z.enum(TEAM_SIZES, { errorMap: () => ({ message: "Choose your team size." }) }),
-  locations: z.enum(LOCATIONS, { errorMap: () => ({ message: "Choose the number of locations." }) }),
-  consent: z.literal(true, { errorMap: () => ({ message: "Tick the box so we can email your report." }) }),
+  teamSize: z.enum(TEAM_SIZES, { error: "Choose your team size." }),
+  locations: z.enum(LOCATIONS, { error: "Choose the number of locations." }),
+  consent: z.literal(true, { error: "Tick the box so we can email your report." }),
 });
 
 export const submissionSchema = z.object({
@@ -36,7 +36,7 @@ export const submissionSchema = z.object({
       startedAt: z.string().datetime().optional(),
       completedAt: z.string().datetime().optional(),
       referrer: z.string().max(500).optional(),
-      utm: z.record(z.string().max(200)).optional(),
+      utm: z.record(z.string(), z.string().max(200)).optional(),
     })
     .optional(),
   /** Honeypot. Real people never fill it; the route answers bots with a quiet success. */
