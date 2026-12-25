@@ -17,6 +17,8 @@ export type Service = {
   get: string[];
   sprint: [string, string, string, string]; // what each 90-day phase looks like for this service
   related: string; // case slug
+  /** Shown on the page and in its FAQPage schema. Client facts must already be in content/cases.ts. */
+  faq: { q: string; a: string }[];
   /** Search title (the layout adds " - DreamSVin"; keep ≤ 48 characters) and description (≤ 155). */
   seoTitle: string;
   seoDescription: string;
@@ -39,6 +41,11 @@ export const SERVICES: Service[] = [
       "Review what the market repeated back, tighten, and plan the next stage.",
     ],
     related: "contiq",
+    faq: [
+      { q: "What does positioning work change in practice?", a: "What you say in a sales conversation, what your website leads with, what you charge and who you turn away. If the position is clear, your team and your customers can repeat it." },
+      { q: "Is this useful for an established business?", a: "Yes. Growth often levels off because the market, the offer or the pricing moved and the business did not. The audit in the first 15 days shows which." },
+      { q: "Do you stop at the strategy?", a: "No. We make the plan and help you carry it out. In days 31 to 60 the new position goes to work in your pitch, your website and your launch." },
+    ],
     seoTitle: "Business Strategy and Positioning for Founders",
     seoDescription: "Clear positioning, offers and pricing for founder-led businesses in India, delivered as a 90-day Growth Sprint: diagnose, plan, execute, optimise.",
   },
@@ -58,6 +65,11 @@ export const SERVICES: Service[] = [
       "Launch, roll out across touchpoints, and review what's working.",
     ],
     related: "snjb",
+    faq: [
+      { q: "Can you do only the website, or only the identity?", a: "Yes, if the diagnosis says that is the gap. We start with an audit of how the brand reads today, then agree what needs to change." },
+      { q: "Do you work with colleges and institutions?", a: "Yes. We rebranded SNJB, a Maharashtra college group founded in 1928, with a new logo, colour and type system and centenary emblems." },
+      { q: "Will our team be able to use the brand without you?", a: "That is what the guidelines are for. You get rules for the logo, colour, typography and tone of voice that your team can apply on its own." },
+    ],
     seoTitle: "Brand Identity and Website Design, India",
     seoDescription: "Brand identity, messaging and websites for colleges, institutions and founder-led firms in India. Built in a 90-day sprint, from audit to launch.",
   },
@@ -77,6 +89,11 @@ export const SERVICES: Service[] = [
       "Review what moved, double down, and plan the next quarter.",
     ],
     related: "nagarsheth-group",
+    faq: [
+      { q: "Do I have to be on camera?", a: "Some of the time, yes. A founder brand needs the founder. We plan formats around your week so it does not take over your calendar." },
+      { q: "Is this a social media package?", a: "No. DreamSVin is a growth partner, not a social media agency. The work starts with your position and your story, and every post has a purpose in the plan." },
+      { q: "How do you decide what to talk about?", a: "We look for the story only you can tell: your expertise, your proof and the questions your customers ask. That sets the pillars, the formats and the calendar." },
+    ],
     seoTitle: "Founder Content and Personal Branding",
     seoDescription: "A content system built around a founder's expertise and voice: strategy, production and a posting rhythm your week can sustain, run as a 90-day sprint.",
   },
@@ -96,6 +113,11 @@ export const SERVICES: Service[] = [
       "Review reach and response, and plan the next season.",
     ],
     related: "ekoham",
+    faq: [
+      { q: "Do we need an existing audience to start?", a: "No. We begin by mapping who already trusts you, which is usually your customers, partners and referrers. The community starts there." },
+      { q: "What kinds of collaborations do you set up?", a: "Creators, brands and institutions whose audience overlaps with yours. We look for partners who can put you in front of the right people." },
+      { q: "How does this fit with content?", a: "Community and collaborations are two of the three parts of our 3C growth model. Content is the third, and events and partnerships give you real moments to share." },
+    ],
     seoTitle: "Community Building and Brand Collaborations",
     seoDescription: "Events, partnerships and creator collaborations that bring the right audience to your business. Part of the CCC growth engine, run in 90-day sprints.",
   },
@@ -115,9 +137,21 @@ export const SERVICES: Service[] = [
       "Review the numbers, tighten the system, and plan the next market.",
     ],
     related: "strongher-after-40",
+    faq: [
+      { q: "When is a business ready for this?", a: "When the offer already works and people buy it, but growth still depends on the founder. If the offer or pricing is unclear, we start at Foundation instead." },
+      { q: "Do we have to change the tools we use?", a: "Not by default. We first trace how leads, sales and delivery move today, then decide what to keep, fix or automate." },
+      { q: "Who runs the system after 90 days?", a: "Your team. Every funnel, system and playbook has an owner, and we run them alongside your people until they hold." },
+    ],
     seoTitle: "Growth Systems, Funnels and Automation",
     seoDescription: "Funnels, automation and SOPs so growth stops depending on the founder doing everything. Built and run with your team in a 90-day Growth Sprint.",
   },
 ];
 
 export const serviceBySlug = (slug: string) => SERVICES.find((s) => s.slug === slug);
+
+/** Case studies that aren't the `related` pick of a service, and the service they show. */
+const MORE_CASES: Record<string, string> = {
+  "priyanshi-yadav": "content-and-personal-branding",
+  "resurgence-capital": "brand-identity-and-websites",
+};
+export const serviceForCase = (caseSlug: string) => SERVICES.find((s) => s.related === caseSlug || s.slug === MORE_CASES[caseSlug]);

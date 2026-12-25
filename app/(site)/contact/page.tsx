@@ -63,7 +63,7 @@ export default function ContactPage() {
                     Message us on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
                   </a>
                 )}
-                <p className="mt-3 text-body-sm text-fg-subtle">{site.city ? `Based in ${site.city}. ` : "Based in India. "}Working with businesses everywhere.</p>
+                <p className="mt-3 text-body-sm text-fg-subtle">{site.city ? `Based in ${site.city}. ` : "Based in Mumbai, India. "}Working with businesses everywhere.</p>
               </div>
 
               <div className="mt-10 flex items-start gap-4 rounded-2xl bg-bg-raised p-5">

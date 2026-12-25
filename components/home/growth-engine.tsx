@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 /**
  * The growth engine chapter (home). Left: the founder's copy and the three Cs as rows. Right: the orbit
  * drawing (the "pull engine", carried over from components/brand/living.tsx and extended).
@@ -120,6 +121,9 @@ export function GrowthEngine() {
           </p>
           <Headline id="ge-h" size="display-md" lines={[CCC.homeTitle]} className="mt-5 max-w-[18ch]" />
           <p className="mt-6 max-w-[48ch] text-body-lg text-fg-muted">{CCC.homeCopy}</p>
+          <Link href="/ccc-growth-model" className="mt-4 inline-flex min-h-11 items-center rounded-sm text-body font-semibold text-fg underline decoration-line-strong underline-offset-[0.22em] hover:text-accent-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+            How the 3C growth model works
+          </Link>
 
           <ol className="ge-rows" aria-label="The three parts of the growth engine" onPointerLeave={() => setHover(false)}>
             {CCC.parts.map((p, i) => {

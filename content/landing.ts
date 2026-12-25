@@ -122,6 +122,7 @@ export const LANDINGS: Landing[] = [
         paras: [
           "Once the foundation holds, the sprint runs the CCC growth engine: Content, Community and Collaborations. Content tells your story and your proof where customers pay attention. Community gathers people who know you and trust you. Collaborations put you in front of the right audiences through partners. Together they move a business from chasing every lead to having opportunities come to it.",
         ],
+        links: [{ href: "/ccc-growth-model", label: "How the 3C growth model works" }],
       },
     ],
     cases: ["snjb", "nagarsheth-group", "contiq"],
@@ -134,6 +135,70 @@ export const LANDINGS: Landing[] = [
       { q: "Is this a social media package?", a: "No. DreamSVin is a growth acceleration partner for founder-led businesses and institutions, not a social media agency. Content may be part of your plan, but the sprint starts with the business." },
     ],
     cta: { title: "Start with the diagnosis.", copy: "Book a free consultation. In one conversation we can tell you whether a 90-day sprint fits." },
+  },
+
+  /* ───────────────────────── The 3C (CCC) growth model ───────────────────────── */
+  {
+    path: "/ccc-growth-model",
+    seoTitle: "The 3C Growth Model (CCC Engine)",
+    seoDescription:
+      "DreamSVin's 3C growth model, or CCC engine: Content, Community and Collaborations. What each part does, when to use it and how it runs in 90 days.",
+    kicker: "The growth engine",
+    h1: ["The 3C growth model:", "Content, Community, Collaborations."],
+    sub: "The 3C growth model, also called the CCC engine, is how DreamSVin helps founder-led businesses attract opportunities instead of chasing every lead. Content earns attention, community builds trust and collaborations open doors.",
+    crumb: "3C growth model",
+    service: { name: "3C growth model (CCC engine)", type: "Business growth consulting" },
+    updated: "2026-12-25",
+    sections: [
+      {
+        h2: "What the three Cs mean",
+        list: [
+          "Content: your story, your expertise and your proof, told consistently where your customers pay attention",
+          "Community: people who know you, trust you and talk about you",
+          "Collaborations: partners, creators and institutions that put you in front of the right people",
+        ],
+        paras: [
+          "Our three Cs are Content, Community and Collaborations. They are different from the 3C strategy model taught in business schools, which looks at the company, its customers and its competitors.",
+        ],
+      },
+      {
+        h2: "Why the three work together",
+        paras: [
+          "Each part is weaker alone. Content without a community is a broadcast. A community with nothing new to talk about goes quiet. A collaboration brings people to your door once, and they leave if there is nothing to stay for.",
+          "Together they feed each other. A collaboration brings new people in, content shows them what you stand for, and the community gives them a reason to stay and to tell someone else.",
+        ],
+        links: [
+          { href: "/what-we-do/content-and-personal-branding", label: "Content and personal branding" },
+          { href: "/what-we-do/community-and-collaborations", label: "Community and collaborations" },
+        ],
+      },
+      {
+        h2: "When to use it, and when to wait",
+        paras: [
+          "Foundation comes first. If your offer, pricing or positioning is unclear, more attention will not fix it. It will only show the problem to more people. In that case we start with strategy and brand.",
+          "The model suits a business with a solid offer that needs steady, qualified demand, and a founder whose reputation is stronger in the room than it is online.",
+        ],
+        links: [{ href: "/what-we-do/business-strategy-and-positioning", label: "Business strategy and positioning" }],
+      },
+      {
+        h2: "The model at work: Nagarsheth Group",
+        paras: [
+          "Nagarsheth Group is a heritage real estate developer in Diu and Daman. We set the founder's position and ran the three Cs around it: a content strategy with a purpose behind every post, an engaged community around his work, and brand collaborations, including a creator experience in Diu.",
+        ],
+        links: [{ href: "/work/nagarsheth-group", label: "Read the Nagarsheth Group case study" }],
+      },
+    ],
+    sprintAfter: 4,
+    sprintIntro: "The 3C model runs inside the same 90-day Growth Sprint as all our work.",
+    cases: ["nagarsheth-group", "ekoham"],
+    casesTitle: "Work built on the three Cs",
+    faq: [
+      { q: "What is the 3C growth model?", a: "It is DreamSVin's approach to growing founder-led businesses through Content, Community and Collaborations. We also call it the CCC engine." },
+      { q: "Is it the same as social media marketing?", a: "No. Social media is one place where content appears. The model also covers the community around your business and the partners who introduce you to new people." },
+      { q: "Do we need all three Cs from the first day?", a: "No. The diagnosis shows which one is the gap. We start there and add the others as the plan moves." },
+      { q: "Does it work for colleges and institutions?", a: "Yes. For SNJB, a Maharashtra college group founded in 1928, online growth runs through the same engine alongside the rebrand." },
+    ],
+    cta: { title: "Find out which C is missing.", copy: "Book a free consultation. We'll look at how opportunities reach you today and where to start." },
   },
 
   /* ───────────────────────── Mumbai ───────────────────────── */
@@ -480,6 +545,7 @@ export const landingByPath = (path: string) => LANDINGS.find((l) => l.path === p
 /** Links for the home page and footer. */
 export const LANDING_LINKS = [
   { href: "/90-day-growth-sprint", label: "The 90-day Growth Sprint" },
+  { href: "/ccc-growth-model", label: "The 3C growth model" },
   { href: "/founder-bottleneck", label: "The founder bottleneck" },
   { href: "/what-we-do/institutions", label: "For colleges and institutions" },
   { href: "/what-we-do/real-estate", label: "For real estate founders" },
