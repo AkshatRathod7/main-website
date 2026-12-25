@@ -101,7 +101,7 @@ export default async function HomePage() {
             id="work-h"
             kicker="Our work"
             index="03"
-            lines={["Eight industries.", "One way of growing."]}
+            lines={["Nine industries.", "One way of growing."]}
             intro="Pick an industry to see who we grew there, and what changed."
           />
           <OurWork />

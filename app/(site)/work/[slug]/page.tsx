@@ -8,12 +8,19 @@ import { Headline } from "@/components/ui/headline";
 import { ButtonLink } from "@/components/ui/button";
 import { Reveal } from "@/components/brand/motion";
 import { CaseCard, FinalCta, Kicker } from "@/components/brand/sections";
-import { CASES, caseBySlug, showQuote } from "@/content/cases";
+import { CASES, caseBySlug, showQuote, step, type Case } from "@/content/cases";
 import { PRIMARY_CTA } from "@/content/site";
 import { serviceForCase } from "@/content/services";
 
 /** Descriptions stay within the 155 characters search results show. */
 const clip = (t: string, n = 155) => (t.length <= n ? t : `${t.slice(0, t.lastIndexOf(" ", n - 1))}…`);
+
+/** The layout adds " - DreamSVin", so leave the focus out when the title would pass 60 characters. */
+const caseTitle = (c: Case) => {
+  const full = `${c.client} Case Study: ${c.focus}`;
+  return full.length <= 48 ? full : `${c.client} Case Study`;
+};
+const caseDescription = (c: Case) => clip(`${c.line} ${c.before}`);
 
 export function generateStaticParams() {
   return CASES.map((c) => ({ slug: c.slug }));
@@ -23,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const c = caseBySlug((await params).slug);
   if (!c) return {};
   return pageMetadata({
-    ownImage: true, title: `${c.client} Case Study: ${c.focus}`, description: clip(`${c.line} ${c.mandate}`), path: `/work/${c.slug}`, type: "article" });
+    ownImage: true, title: caseTitle(c), description: caseDescription(c), path: `/work/${c.slug}`, type: "article" });
 }
 
 export default async function CasePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -45,8 +52,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
           { name: c.client, path: `/work/${c.slug}` },
         ]), organizationNode(), caseNode({
           client: c.client,
-          title: `${c.client} Case Study: ${c.focus}`,
-          description: clip(`${c.line} ${c.mandate}`),
+          title: caseTitle(c),
+          description: caseDescription(c),
           path: `/work/${c.slug}`,
         }))}
       />
@@ -106,12 +113,17 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
             <section className="py-10">
               <h2 className="label-mono text-accent-text">What we built</h2>
               <Reveal as="ul" className="mt-6 grid gap-3">
-                {c.built.map((b, i) => (
-                  <li key={b} className="rv flex gap-4 rounded-2xl bg-bg-raised p-5 text-body-lg" style={{ ["--i" as string]: i }}>
-                    <span className="numeric pt-1 text-body-sm text-fg-subtle">0{i + 1}</span>
-                    {b}
-                  </li>
-                ))}
+                {c.built.map((b, i) => {
+                  const [name, text] = step(b);
+                  return (
+                    <li key={b} className="rv flex gap-4 rounded-2xl bg-bg-raised p-5 text-body-lg" style={{ ["--i" as string]: i }}>
+                      <span className="numeric pt-1 text-body-sm text-fg-subtle">0{i + 1}</span>
+                      <span>
+                        {name && <strong className="font-semibold">{name}.</strong>} {text}
+                      </span>
+                    </li>
+                  );
+                })}
               </Reveal>
             </section>
 

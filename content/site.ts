@@ -35,7 +35,7 @@ export const HERO = {
 
 export const TRUST = {
   label: "Trusted by colleges, startups, developers, financial firms and founder-led brands",
-  names: ["SNJB", "ContIQ", "Nagarsheth Group", "Resurgence Capital", "Ekoham", "Audex", "Strongher After 40", "Supremm Bhagar", "Priyanshi Yadav", "Oceanman Goa", "Spectratix Pharma", "Mengo", "Karishma Rathod", "Prustlr", "Bandma", "Entrelogy Business School", "Yogsadhak", "Chandani Academy", "Eureka Forbes", "Redefined", "Culture Circle", "Here Comes The Bride"],
+  names: ["SNJB", "ContIQ", "Nagarsheth Group", "Resurgence Capital", "Ekoham", "Audex", "StrongHer After 40", "Supremm Bhagar", "Priyanshi Yadav", "Oceanman Goa", "Spectratix Pharma", "Mengo", "Karishma Rathod", "Prustlr", "Bandma", "Entrelogy Business School", "Yogsadhak", "Chandani Academy", "Eureka Forbes", "Redefined", "Culture Circle", "Here Comes The Bride"],
 } as const;
 
 /**

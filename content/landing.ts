@@ -183,7 +183,7 @@ export const LANDINGS: Landing[] = [
       {
         h2: "The model at work: Nagarsheth Group",
         paras: [
-          "Nagarsheth Group is a heritage real estate developer in Diu and Daman. We set the founder's position and ran the three Cs around it: a content strategy with a purpose behind every post, an engaged community around his work, and brand collaborations, including a creator experience in Diu.",
+          "Nagarsheth Group is a heritage developer in Diu and Daman that sells to NRI buyers. We positioned its founder, Dhaval Upendrakumar, as the local expert those buyers can trust, then ran the three Cs around him. Content: four pillars and a daily publishing rhythm. Community: the BNC Real Estate Room, hosted in Mumbai. Collaborations: an experiential podcast with creator Chintan Vasani.",
         ],
         links: [{ href: "/work/nagarsheth-group", label: "Read the Nagarsheth Group case study" }],
       },
@@ -196,7 +196,7 @@ export const LANDINGS: Landing[] = [
       { q: "What is the 3C growth model?", a: "It is DreamSVin's approach to growing founder-led businesses through Content, Community and Collaborations. We also call it the CCC engine." },
       { q: "Is it the same as social media marketing?", a: "No. Social media is one place where content appears. The model also covers the community around your business and the partners who introduce you to new people." },
       { q: "Do we need all three Cs from the first day?", a: "No. The diagnosis shows which one is the gap. We start there and add the others as the plan moves." },
-      { q: "Does it work for colleges and institutions?", a: "Yes. For SNJB, a Maharashtra college group founded in 1928, online growth runs through the same engine alongside the rebrand." },
+      { q: "Does it work for colleges and institutions?", a: "Yes, once the foundation is in place. With SNJB, a Maharashtra group founded in 1928, we started there: one brand system for 17 institutions, and a plan that puts the enquiry path first." },
     ],
     cta: { title: "Find out which C is missing.", copy: "Book a free consultation. We'll look at how opportunities reach you today and where to start." },
   },
@@ -212,7 +212,7 @@ export const LANDINGS: Landing[] = [
     sub: "DreamSVin is based in Mumbai. We work with founders who have built something real and now need it to grow without depending on them for everything.",
     crumb: "Mumbai",
     service: { name: "Business growth consulting in Mumbai", type: "Business growth consulting", area: "mumbai" },
-    updated: "2026-11-25",
+    updated: "2026-12-25",
     sections: [
       {
         h2: "Mumbai is our base",
@@ -236,7 +236,7 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Industries we have worked in",
         paras: [
-          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we built a website for Resurgence Capital. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
+          "Our work spans real estate, financial services, professional services and creators, consumer brands, health and wellness, events, education and technology. In real estate we built the founder's brand for Nagarsheth Group, a heritage developer. In financial services we secured Resurgence Capital's domain and built its website from scratch in code. For a practising Chartered Accountant, we ran complete growth through the CCC engine.",
         ],
         links: [
           { href: "/what-we-do/real-estate", label: "Founder branding for real estate" },
@@ -282,7 +282,7 @@ export const LANDINGS: Landing[] = [
     sub: "For founder-led businesses, colleges and technology founders in Pune. A 90-day Growth Sprint that you run with us, not a report you read and file.",
     crumb: "Pune",
     service: { name: "Business growth consulting in Pune", type: "Business growth consulting", area: "pune" },
-    updated: "2026-11-25",
+    updated: "2026-12-25",
     sections: [
       {
         h2: "How we work with Pune businesses",
@@ -295,7 +295,7 @@ export const LANDINGS: Landing[] = [
         h2: "Colleges and institutions",
         paras: [
           "Pune is an education city. Many of its colleges and institutes have a reputation that their brand and website don't yet show. Families now judge an institution online long before they visit a campus.",
-          "This is work we have done. We rebranded SNJB, a Maharashtra college group founded in 1928, across its institutions: a new logo, a colour and type system, centenary emblems, and online growth through the CCC engine. We have also worked with Entrelogy Business School and PharmaGyan Academy.",
+          "This is work we have done. SNJB, a Maharashtra group of 17 institutions founded in 1928, was ready for one brand that carries the strength of the whole group. We audited every institute, built one brand system for all 17 and planned its centenary to 2028. In Pune, we designed an invite-only founder event for Entrelogy Business School to fill its programmes.",
         ],
         links: [{ href: "/what-we-do/institutions", label: "Branding and growth for institutions" }],
       },
@@ -419,7 +419,7 @@ export const LANDINGS: Landing[] = [
     sub: "Your reputation took decades to build. Your brand, your website and your presence online should show it. We close that gap, and help you keep it closed.",
     crumb: "Institutions",
     service: { name: "Branding and growth for colleges and institutions", type: "Branding and growth consulting for educational institutions", area: "maharashtra" },
-    updated: "2026-11-25",
+    updated: "2026-12-25",
     sections: [
       {
         h2: "The gap we close",
@@ -443,8 +443,8 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: the SNJB rebrand",
         paras: [
-          "SNJB is a group of colleges founded in 1928. Its brand needed to reflect the quality and ambition of the institutions behind it. We rebuilt the brand end to end, across the group, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic.",
-          "The work covered a new logo inspired by knowledge and learning, the colour palette and typography system, \"100 Years Legacy\" centenary emblems, and the group's tagline brought to life: Vision through Knowledge. Life through Character. Online growth runs through the CCC framework. The rollout is in progress across the group.",
+          "SNJB is a group of 17 institutions founded in 1928, including K. B. Jain College of Engineering and Shri H. H. J. B. Polytechnic. Each had grown its own identity. With the centenary coming in 2028, the next step was one brand that carries its full strength well beyond Nashik, and web pages that make it easy for students to enquire.",
+          "We benchmarked SNJB on a 25-point institutional growth framework, reviewed 12 institute web pages across 4 platforms and audited every institute on the ground with principals, HODs and faculty. Then we built one master brand for all 17: logo system, palette, typography and brand book, with the tagline Vision through Knowledge. Life through Character. We created the ANEKANT centenary identity, a trademark plan and a roadmap to 2028, and ran a Student Development Program for the Polytechnic. The rollout is in progress across the group.",
         ],
       },
       {
@@ -485,7 +485,7 @@ export const LANDINGS: Landing[] = [
     sub: "In real estate, buyers want to know who is behind the project. We turn the founder's story into the developer's strongest asset, and build the engine that keeps it working.",
     crumb: "Real estate",
     service: { name: "Founder branding for real estate businesses", type: "Founder branding and growth consulting" },
-    updated: "2026-11-25",
+    updated: "2026-12-25",
     sections: [
       {
         h2: "Why the founder matters in real estate",
@@ -508,8 +508,8 @@ export const LANDINGS: Landing[] = [
       {
         h2: "Proof: Nagarsheth Group",
         paras: [
-          "Nagarsheth Group is a heritage real estate developer in Daman and Diu. The founder, Dhaval Upendrakumar, had a strong story that was not yet working as an asset. Our mandate was to build the founder's complete brand and run the CCC growth engine alongside it.",
-          "We built founder positioning, a content strategy with a purpose behind every post, brand collaborations that opened new doors, and an engaged community around his work. The CCC system included a creator experience in Diu. The engine is live and building through the season.",
+          "Nagarsheth Group is a heritage developer in Diu and Daman whose story goes back to the 1800s, selling to NRI buyers in Mumbai, London and beyond. The next step was to put founder Dhaval Upendrakumar at the front of that story, with a steady publishing rhythm and a smooth path from interest to enquiry.",
+          "We positioned Dhaval as the Diu & Daman expert NRI buyers can trust, on 4 content pillars, and ran a 3-day shoot and a daily publishing rhythm from one shared tracker. We landed an experiential podcast with creator Chintan Vasani, launched 3 founder IPs in one season (Ponto de Vista, Beyond Wealth and Decoding Real Estate) and hosted the BNC Real Estate Room in Mumbai. We also designed an NRI lead system: a buyer registers in a minute and gets an instant WhatsApp reply in their own time zone.",
         ],
       },
       {

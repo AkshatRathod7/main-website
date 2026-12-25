@@ -67,7 +67,7 @@ export const SERVICES: Service[] = [
     related: "snjb",
     faq: [
       { q: "Can you do only the website, or only the identity?", a: "Yes, if the diagnosis says that is the gap. We start with an audit of how the brand reads today, then agree what needs to change." },
-      { q: "Do you work with colleges and institutions?", a: "Yes. We rebranded SNJB, a Maharashtra college group founded in 1928, with a new logo, colour and type system and centenary emblems." },
+      { q: "Do you work with colleges and institutions?", a: "Yes. We built one brand system for the 17 institutions of SNJB, a Maharashtra group founded in 1928: logo system, palette, typography and brand book." },
       { q: "Will our team be able to use the brand without you?", a: "That is what the guidelines are for. You get rules for the logo, colour, typography and tone of voice that your team can apply on its own." },
     ],
     seoTitle: "Brand Identity and Website Design, India",
@@ -153,5 +153,8 @@ export const serviceBySlug = (slug: string) => SERVICES.find((s) => s.slug === s
 const MORE_CASES: Record<string, string> = {
   "priyanshi-yadav": "content-and-personal-branding",
   "resurgence-capital": "brand-identity-and-websites",
+  bandma: "growth-systems-and-scale",
+  audex: "growth-systems-and-scale",
+  kodly: "content-and-personal-branding",
 };
 export const serviceForCase = (caseSlug: string) => SERVICES.find((s) => s.related === caseSlug || s.slug === MORE_CASES[caseSlug]);
